@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HEARTS2CORE — Kenalan sama Circle Kita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <nav class="glass nav">
+    <span class="brand">H2C</span>
+    <div class="links">
+      <a href="#member">Member</a>
+      <a href="#album">Album</a>
+      <a href="#playlist">Playlist</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="photo-empty logo floaty">LOGO</div>
+    <p class="glass pill">@hearts2c0re</p>
+    <h1>HEARTS<span class="stroke">2</span><br />CORE</h1>
+    <p class="lead">DØN'T ASK WHËN W'LL F!N!SH TS!LK MËMØ — kenalan sama circle kecil kita yang isinya biru, kuning, dan banyak kenangan.</p>
+    <div class="stats">
+      <div class="glass stat"><b>20</b><span>postingan</span></div>
+      <div class="glass stat"><b>1.081</b><span>pengikut</span></div>
+      <div class="glass stat"><b>1.085</b><span>mengikuti</span></div>
+    </div>
+  </header>
+
+  <section id="member" class="section">
+    <h2>Data Diri <mark>Member</mark></h2>
+    <div class="members" id="members"></div>
+  </section>
+
+  <section id="album" class="section">
+    <h2>Album <mark>Kenangan</mark></h2>
+    <div class="album" id="album-grid"></div>
+  </section>
+
+  <section id="playlist" class="section">
+    <h2>Play<mark>list</mark></h2>
+    <div class="glass player">
+      <div class="now">
+        <div class="photo-empty disc spin">♫</div>
+        <p class="label">Now playing</p>
+        <p class="now-title" id="now-title"></p>
+        <p id="now-artist"></p>
+        <a id="now-link" class="btn" target="_blank" rel="noreferrer">Dengerin di Spotify</a>
+      </div>
+      <ol class="tracks" id="tracks"></ol>
+    </div>
+  </section>
+
+  <footer>ⓒ.II/I . H2C — Till die forever</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
